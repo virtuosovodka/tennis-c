@@ -84,3 +84,15 @@ int point_display(int points){
     } 
     return 40;
 }
+
+//free memory 
+void free_game(struct GameState *state){
+    struct PointNode *current = state->head;
+    while (current != NULL){
+        struct PointNode *next = current->next;
+        free(current->data);
+        free(current);
+        current = next;
+    }
+    state->head = NULL;
+}

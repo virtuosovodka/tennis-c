@@ -35,6 +35,7 @@ int main(){
             save_match(&state);
             save_match_binary(&state);
             match_over = 1;
+            free_game(&state);
             break;
         }
         //walk the dispatch table looking for key, call function there
@@ -45,6 +46,7 @@ int main(){
                     printf("Match over!\n");
                     save_match(&state);
                     save_match_binary(&state);
+                    free_game(&state);
                     match_over = 1;
                 }
                 handled = 1;

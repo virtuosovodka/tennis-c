@@ -33,5 +33,5 @@ struct Command {
 void init_game(struct GameState *state, char *name1, char *name2);
 int award_point(struct GameState *state, int winner);
 int point_display(int points);
-
+void free_game(struct GameState *state);
 #endif
